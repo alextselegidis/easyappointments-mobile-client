@@ -1,5 +1,11 @@
 # Easy!Appointments - Android Client
 
+<p align="center">
+  <a href="https://easyappointments.org/services/managed-hosting/">
+    <img alt="Deploy with Managed Hosting" src="https://raw.githubusercontent.com/alextselegidis/easyappointments/develop/.github/deploy-button.svg" height="32">
+  </a>
+</p>
+
 > This document is a work in progress.
 
 Android application for the [Easy!Appointments](https://github.com/alextselegidis/easyappointments) scheduling system.
